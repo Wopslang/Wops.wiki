@@ -1,0 +1,1 @@
+We'll make the wiki as soon as possible after we release version alpha 1.0
